@@ -1,3 +1,6 @@
+# A simple python calculator able to do basic arithmetic
+# Created by: Daniel Madumere
+
 def get_number(prompt, op=0):
     while True:
         try:
