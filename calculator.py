@@ -1,5 +1,6 @@
 # A simple python calculator able to do basic arithmetic
 # Created by: Daniel Madumere
+import os
 
 def get_number(prompt, op=0):
     while True:
@@ -37,10 +38,17 @@ def calculate(n1, op, n2):
     else:
         total = n1 / n2
         return total
+    
+
+def clear_screen():
+    if os.name == "nt":
+        os.system("cls")
+    os.system("clear")
 
 
 def main():
     while True:
+        clear_screen()
         print("---My Calculator---")
         num1 = get_number("Enter The First Number: ")
         operator = get_operator()
